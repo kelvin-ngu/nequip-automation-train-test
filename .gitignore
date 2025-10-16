@@ -1,0 +1,36 @@
+# Data files
+*.extxyz
+*.xyz
+*.json
+
+# Model files
+*.model
+*.ckpt
+*.pt
+*.pth
+*.h5
+
+# Logs and outputs
+*.log
+*.out
+*.err
+wandb/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Editor/OS specific
+.vscode/
+.DS_Store
+*.swp
+*~
